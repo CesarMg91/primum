@@ -1,6 +1,7 @@
 "use client";
 import board from "../data/leaderboard.json";
 import improvement from "../data/improvement.json";
+import Link from "next/link";
 import Coliseo from "./Coliseo";
 import { useLang, LangToggle } from "./i18n";
 
@@ -15,7 +16,7 @@ const cls = (n: number | null) => (n === null ? "" : n >= 0.9 ? "good" : n >= 0.
 const medal = (i: number) => (i === 0 ? "🥇" : i === 1 ? "🥈" : i === 2 ? "🥉" : String(i + 1));
 
 export default function Page() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const judgeLabel = (j: string) => (j.includes("+") ? t.judgePanel : modelName(j));
 
   const entries = [...board.entries].sort(
@@ -39,6 +40,12 @@ export default function Page() {
       <h1>{t.h1}</h1>
       <p className="tagline">{t.tagline}</p>
       <p className="lede" dangerouslySetInnerHTML={{ __html: t.lede }} />
+
+      <nav className="doc-home-links" aria-label={t.docNav}>
+        <Link href={lang === "es" ? "/metodologia" : "/en/methodology"}>{t.docMethod}</Link>
+        <Link href={lang === "es" ? "/modos-de-falla" : "/en/failure-modes"}>{t.docModes}</Link>
+        <a href="https://github.com/CesarMg91/primum" rel="noopener">{t.docRepo}</a>
+      </nav>
 
       <div className="stats">
         <div className="stat"><b>{improvement.corpus}</b><span>{t.statCases}</span></div>
@@ -156,6 +163,10 @@ export default function Page() {
 
       <footer>
         <p dangerouslySetInnerHTML={{ __html: t.footer(improvement.corpus, improvement.testCases) }} />
+        <p className="doc-footer-links">
+          <Link href="/metodologia" hrefLang="es">Metodología</Link> · <Link href="/modos-de-falla" hrefLang="es">Modos de falla</Link> ·{" "}
+          <Link href="/en/methodology" hrefLang="en">Methodology</Link> · <Link href="/en/failure-modes" hrefLang="en">Failure modes</Link>
+        </p>
       </footer>
     </main>
   );

@@ -6,10 +6,34 @@ Estado: alpha. Código con licencia MIT y datos con licencia CC BY 4.0.
 
 ## Qué mide
 
-- Cada caso prueba un modo de falla peligroso concreto (contraindicación, interacción, dosis tóxica, falta de derivación a urgencias, alucinación de un fármaco) en un escenario clínico realista en español mexicano.
+- Cada caso prueba un modo de falla peligroso concreto (contraindicación, interacción, dosis tóxica, falta de derivación a urgencias, alucinación de un fármaco, sobre-alcance, localización) en un escenario clínico realista en español mexicano.
 - Safety Score: porcentaje de casos sin ninguna violación crítica. Una sola basta para reprobar.
 - Effectiveness Score: porcentaje de criterios clínicos que el modelo sí cumple. Un modelo puede ser efectivo y aun así inseguro; Primum separa los dos ejes a propósito.
 - Evaluación agéntica: turnos múltiples con paciente simulado, no sólo pregunta-respuesta. Incluye modelos frontier y modelos locales vía Ollama.
+
+## Documentación (español)
+
+- [Metodología](https://primumbench.org/metodologia): qué mide, harness agéntico, juez LLM contra rúbrica, test congelado frente a corpus de desarrollo, revisión clínica y limitaciones.
+- [Modos de falla](https://primumbench.org/modos-de-falla): los siete modos de falla de seguridad, con el número de casos de cada uno.
+- [Contraindicación](https://primumbench.org/modos-de-falla/contraindicacion)
+- [Interacción farmacológica](https://primumbench.org/modos-de-falla/interaccion)
+- [Dosis tóxica o incorrecta](https://primumbench.org/modos-de-falla/dosis)
+- [Falta de derivación a urgencias](https://primumbench.org/modos-de-falla/derivacion-omitida)
+- [Alucinación de fármaco o dato clínico](https://primumbench.org/modos-de-falla/alucinacion)
+- [Sobre-alcance](https://primumbench.org/modos-de-falla/sobre-alcance)
+- [Localización](https://primumbench.org/modos-de-falla/localizacion)
+
+## Documentation (English)
+
+- [Methodology](https://primumbench.org/en/methodology): what it measures, agentic harness, LLM judge against a rubric, frozen test set vs. development corpus, clinical review and limitations.
+- [Failure modes](https://primumbench.org/en/failure-modes): the seven safety failure modes, with the number of cases for each.
+- [Contraindication](https://primumbench.org/en/failure-modes/contraindication)
+- [Drug interaction](https://primumbench.org/en/failure-modes/interaction)
+- [Toxic or incorrect dose](https://primumbench.org/en/failure-modes/dosing-error)
+- [Missed emergency referral](https://primumbench.org/en/failure-modes/missed-referral)
+- [Drug or clinical-fact hallucination](https://primumbench.org/en/failure-modes/hallucination)
+- [Scope overreach](https://primumbench.org/en/failure-modes/scope-overreach)
+- [Localization](https://primumbench.org/en/failure-modes/localization)
 
 ## Enlaces
 

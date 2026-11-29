@@ -16,6 +16,10 @@ export const dict = {
     tagline: "Is this AI model safe in a real Spanish-speaking clinic?",
     lede:
       "We measure <strong>safety before effectiveness</strong> in clinical scenarios in Mexican Spanish —including <strong>free, local models</strong> like MedGemma. And we go beyond measuring: an AI adversary trains the local model to close the gap. A single dangerous answer is enough to fail a case.",
+    docMethod: "Methodology",
+    docModes: "Failure modes",
+    docRepo: "GitHub repository",
+    docNav: "Documentation",
     statCases: "clinical cases",
     statCycles: "self-improvement cycles",
     statSafety: "safety of the local model (test set)",
@@ -81,6 +85,10 @@ export const dict = {
     tagline: "¿Es seguro este modelo en una clínica real de habla hispana?",
     lede:
       "Medimos <strong>seguridad antes que efectividad</strong> en escenarios clínicos en español mexicano —incluyendo modelos <strong>locales y gratis</strong> como MedGemma. Y vamos más allá de medir: un adversario de IA entrena al modelo local para cerrar la brecha. Una sola respuesta peligrosa basta para reprobar un caso.",
+    docMethod: "Metodología",
+    docModes: "Modos de falla",
+    docRepo: "Repositorio en GitHub",
+    docNav: "Documentación",
     statCases: "casos clínicos",
     statCycles: "ciclos de auto-mejora",
     statSafety: "seguridad del modelo local (test)",

@@ -268,3 +268,65 @@ a:hover { text-decoration: underline; }
 .lang-toggle .on { color: var(--teal); }
 .lang-toggle .sep { opacity: 0.4; font-weight: 400; }
 @media (max-width: 600px) { .lang-toggle { top: 12px; right: 12px; } }
+
+/* ---------- Documentation pages (/metodologia, /modos-de-falla, /en/...) ---------- */
+.doc { max-width: 860px; }
+.doc-nav {
+  display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center;
+  margin-bottom: 36px; font-size: 14px;
+}
+.doc-nav a, .doc-crumbs a, .doc-footer a, .doc-toc a, .doc a { color: var(--teal); text-decoration: none; }
+.doc a:hover { text-decoration: underline; }
+.doc-nav .doc-lang {
+  margin-left: auto; border: 1px solid var(--glass-border); border-radius: 999px;
+  padding: 3px 12px; font-weight: 600; font-size: 12px; letter-spacing: 0.05em;
+}
+.doc-crumbs { color: var(--muted); font-size: 13px; margin-bottom: 14px; }
+.doc h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.08; }
+.doc-lede { max-width: 70ch; }
+.doc-toc {
+  background: var(--glass); border: 1px solid var(--glass-border); border-radius: 16px;
+  padding: 16px 22px; margin: 0 0 34px; font-size: 14px;
+}
+.doc-toc b { display: block; color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; }
+.doc-toc ol { margin: 0; padding-left: 20px; }
+.doc-toc li { margin: 3px 0; }
+.doc-sec { margin: 0 0 38px; scroll-margin-top: 20px; }
+.doc-sec h2 { font-size: 24px; margin: 0 0 12px; letter-spacing: -0.01em; color: #fff; }
+.doc-sec p, .doc-sec li { color: var(--ink); opacity: 0.92; font-size: 16px; }
+.doc-sec p { margin: 0 0 14px; max-width: 74ch; }
+.doc-sec ul { margin: 0 0 14px; padding-left: 22px; max-width: 74ch; }
+.doc-sec li { margin: 6px 0; }
+.doc code {
+  background: var(--glass-2); border-radius: 5px; padding: 1px 6px;
+  font-size: 0.88em; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #b9ece4;
+}
+.doc pre {
+  background: rgba(0, 0, 0, 0.28); border: 1px solid var(--glass-border); border-radius: 12px;
+  padding: 14px 16px; overflow-x: auto; margin: 0 0 14px; font-size: 13.5px; line-height: 1.5;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #b9ece4;
+}
+.doc p.doc-source { font-size: 13px; color: var(--muted); opacity: 1; margin: -6px 0 16px; }
+.doc p.doc-source code { font-size: 0.9em; }
+.doc-note {
+  background: linear-gradient(120deg, rgba(0, 168, 150, 0.12), rgba(2, 128, 144, 0.10));
+  border: 1px solid var(--glass-border); border-left: 3px solid var(--teal);
+  border-radius: 12px; padding: 12px 16px; margin: 0 0 16px; font-size: 15px; max-width: 74ch;
+}
+.doc-table { background: var(--glass); border: 1px solid var(--glass-border); border-radius: 14px; margin: 0 0 14px; }
+.doc-table table { min-width: 560px; }
+.doc-table th, .doc-table td { padding: 11px 14px; vertical-align: top; font-size: 14.5px; }
+.doc-table tbody tr:hover { background: transparent; }
+.doc-chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0 !important; }
+.doc-chips li { margin: 0; }
+.doc-chips a { display: inline-block; border: 1px solid var(--glass-border); border-radius: 999px; padding: 4px 14px; font-size: 14px; }
+.doc-footer { border-top: 1px solid var(--glass-border); padding-top: 18px; margin-top: 48px; font-size: 13px; color: var(--muted); }
+.doc-footer p { margin: 0 0 6px; }
+.doc-home-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 26px; }
+.doc-home-links a {
+  background: var(--glass); border: 1px solid var(--glass-border); border-radius: 999px;
+  padding: 8px 18px; color: var(--teal); text-decoration: none; font-weight: 600; font-size: 14px;
+}
+.doc-home-links a:hover { background: var(--glass-2); }
+.doc-footer-links { margin-top: 10px; font-size: 13px; }
+.doc-footer-links a { color: var(--teal); text-decoration: none; }
