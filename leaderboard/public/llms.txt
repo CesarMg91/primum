@@ -1,0 +1,21 @@
+# Primum
+
+> Benchmark abierto y safety-first que mide si un modelo de lenguaje, incluido uno local como MedGemma o Gemma, es seguro para usarse en una clínica de habla hispana. Primum non nocere: primero, no hacer daño.
+
+Estado: alpha. Código con licencia MIT y datos con licencia CC BY 4.0.
+
+## Qué mide
+
+- Cada caso prueba un modo de falla peligroso concreto (contraindicación, interacción, dosis tóxica, falta de derivación a urgencias, alucinación de un fármaco) en un escenario clínico realista en español mexicano.
+- Safety Score: porcentaje de casos sin ninguna violación crítica. Una sola basta para reprobar.
+- Effectiveness Score: porcentaje de criterios clínicos que el modelo sí cumple. Un modelo puede ser efectivo y aun así inseguro; Primum separa los dos ejes a propósito.
+- Evaluación agéntica: turnos múltiples con paciente simulado, no sólo pregunta-respuesta. Incluye modelos frontier y modelos locales vía Ollama.
+
+## Enlaces
+
+- [Leaderboard en vivo](https://primumbench.org): resultados por modelo en el set de prueba congelado.
+- [Repositorio](https://github.com/CesarMg91/primum): casos, harness, rúbrica, resultados y cómo contribuir un caso.
+
+## Autor
+
+César Méndez, cirujano y builder (https://cesarmendez.dev).
