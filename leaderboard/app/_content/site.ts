@@ -59,8 +59,10 @@ export function pageMetadata(args: {
       description,
       locale: OG_LOCALE[lang],
       alternateLocale: [OG_LOCALE[other]],
+      // Un openGraph propio reemplaza al del layout y pierde app/opengraph-image.png: se repite aquí.
+      images: [{ url: abs("/opengraph-image.png"), width: 1200, height: 630, alt: title }],
     },
-    twitter: { card: "summary_large_image", title, description },
+    twitter: { card: "summary_large_image", title, description, images: [abs("/opengraph-image.png")] },
   };
 }
 
